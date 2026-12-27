@@ -5,7 +5,7 @@
 Futbol gözlem ve scout rapor platformu. Kullanıcılar oyuncu, teknik direktör ve takım raporlarını okuyabilir, kendi gözlemlerini yayınlayabilir.
 
 - **Web:** [gncscout.com](https://gncscout.com)
-- **Mobil:** App Store ve [Google Play](https://play.google.com/store/apps/details?id=com.gncscout.app)
+- **Mobil:** [App Store](https://apps.apple.com/tr/app/gnc-scout/id6827344022) ve [Google Play](https://play.google.com/store/apps/details?id=com.gncscout.app)
 
 > Kaynak kod kapalıdır. Bu sayfa projeyi tanıtmak için hazırlanmıştır.
 
