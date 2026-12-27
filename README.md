@@ -1,27 +1,32 @@
 # GNCScout
 
-Scoutların oyuncu, takım ve teknik direktör raporları paylaştığı futbol gözlem ve analiz platformu.
+![GNCScout](gncscout-banner.png)
 
-**Web:** [gncscout.com](https://gncscout.com)
+Futbol gözlem ve scout rapor platformu. Kullanıcılar oyuncu, teknik direktör ve takım raporlarını okuyabilir, kendi gözlemlerini yayınlayabilir.
 
-**Mobil:** App Store ve Google Play'de yayında
+- **Web:** [gncscout.com](https://gncscout.com)
+- **Mobil:** App Store ve [Google Play](https://play.google.com/store/apps/details?id=com.gncscout.app)
 
-> Bu depo projenin tanıtımı içindir. Kaynak kod kapalıdır.
-
-![GNCScout ana sayfa](gncscout-1.png)
+> Kaynak kod kapalıdır. Bu sayfa projeyi tanıtmak için hazırlanmıştır.
 
 ## Özellikler
 
-- **Raporlar:** Mevki, ülke, güçlü ve zayıf yönlerle oyuncu analizi. Türe ve mevkiye göre filtreleme.
-- **Transfer Merkezi:** Scoutların kulüplere önerdiği transferler.
-- **Karşılaştırma:** Oyuncuları yan yana inceleme.
-- **Benzer Oyuncu:** Benzer profildeki oyuncuları bulma.
-- **Maçlar:** Maç takibi.
-- **Araçlar:** Lig simülasyonu ve menajer modu.
-- **Topluluk:** Scout profilleri, takip ve beğeni.
-- **Dil:** Türkçe ve İngilizce.
+- **Scout raporları:** Oyuncu, teknik direktör ve takım raporları
+- **Oyuncu karşılaştırma:** 30 performans ölçüsünde dört oyuncuya kadar karşılaştırma
+- **Benzer oyuncu:** Seçilen oyuncuya benzeyen oyuncuları bulma
+- **Transfer Merkezi:** Transferler, bedelleri ve tarihleri
+- **Maçlar:** Canlı skor, fikstür ve lig istatistikleri
+- **Dil desteği:** Türkçe ve İngilizce
 
-![Rapor listesi](gncscout-2.png)
+## Ekran görüntüleri
+
+### Web
+
+![GNCScout ana sayfa](gncscout-masaustu.png)
+
+### Mobil
+
+![GNCScout telefon ekranları](gncscout-telefon.png)
 
 ## Teknolojiler
 
@@ -29,6 +34,7 @@ PHP, MySQL, JavaScript, HTML5, CSS3
 
 ## Geliştirici
 
-Muhammed Furkan Gençkurt
+**Muhammed Furkan Gençkurt**
 
-[LinkedIn](https://www.linkedin.com/in/muhammed-furkan-gen%C3%A7kurt-7093a63b1/) · [GitHub](https://github.com/furkangenckurt)
+- [GitHub](https://github.com/furkangenckurt)
+- [LinkedIn](https://www.linkedin.com/in/muhammed-furkan-gen%C3%A7kurt-7093a63b1/)
